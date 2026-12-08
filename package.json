@@ -1,0 +1,15 @@
+{
+  "name": "javascript-deep-dive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advanced JavaScript and event loop challenges",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "day:01": "node examples/node-scheduling.js"
+  }
+}
