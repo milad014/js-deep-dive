@@ -18,7 +18,7 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 | Day | Topic | Status |
 | --- | --- | --- |
 | 01 | Event Loop, execution order, tasks and microtasks | In progress |
-| 02 | Execution context, scope chain and hoisting | Planned |
+| 02 | Execution context, scope chain and hoisting | Published |
 | 03 | Closures, lexical environments and memory | Planned |
 | 04 | this, call, apply, bind and arrow functions | Planned |
 | 05 | Prototypes, inheritance and property lookup | Planned |
@@ -37,11 +37,11 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 
 ## Run the examples
 
-```bash
+~~~bash
 npm install
 npm test
 npm run day:01
-```
+~~~
 
 ## How to solve a challenge
 
@@ -54,13 +54,13 @@ npm run day:01
 
 ## Repository structure
 
-```text
+~~~text
 days/       Daily lessons and challenge statements
 src/        Your implementation workspace
 tests/      Automated tests
 examples/   Runnable experiments
 solutions/  Solution guidance (kept separate from challenges)
-```
+~~~
 
 ## Important
 
