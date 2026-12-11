@@ -20,7 +20,7 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 | 01 | Event Loop, execution order, tasks and microtasks | In progress |
 | 02 | Execution context, scope chain and hoisting | Published |
 | 03 | Closures, lexical environments and memory | Published |
-| 04 | this, call, apply, bind and arrow functions | Planned |
+| 04 | this, call, apply, bind and arrow functions | Published |
 | 05 | Prototypes, inheritance and property lookup | Planned |
 | 06 | Promises, chaining and error propagation | Planned |
 | 07 | async/await and concurrency patterns | Planned |
