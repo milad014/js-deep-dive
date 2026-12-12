@@ -21,7 +21,7 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 | 02 | Execution context, scope chain and hoisting | Published |
 | 03 | Closures, lexical environments and memory | Published |
 | 04 | this, call, apply, bind and arrow functions | Published |
-| 05 | Prototypes, inheritance and property lookup | Planned |
+| 05 | Prototypes, inheritance and property lookup | Published |
 | 06 | Promises, chaining and error propagation | Planned |
 | 07 | async/await and concurrency patterns | Planned |
 | 08 | Iterators, generators and the iterable protocol | Planned |
