@@ -23,7 +23,7 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 | 04 | this, call, apply, bind and arrow functions | Published |
 | 05 | Prototypes, inheritance and property lookup | Published |
 | 06 | Promises, chaining and error propagation | Published |
-| 07 | async/await and concurrency patterns | Planned |
+| 07 | async/await and concurrency patterns | Published |
 | 08 | Iterators, generators and the iterable protocol | Planned |
 | 09 | Browser event loop, rendering and Web APIs | Planned |
 | 10 | Node.js event loop and libuv | Planned |
