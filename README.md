@@ -24,7 +24,7 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 | 05 | Prototypes, inheritance and property lookup | Published |
 | 06 | Promises, chaining and error propagation | Published |
 | 07 | async/await and concurrency patterns | Published |
-| 08 | Iterators, generators and the iterable protocol | Planned |
+| 08 | Iterators, generators and the iterable protocol | Published |
 | 09 | Browser event loop, rendering and Web APIs | Planned |
 | 10 | Node.js event loop and libuv | Planned |
 | 11 | Memory management, garbage collection and leaks | Planned |
