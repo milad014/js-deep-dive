@@ -1,6 +1,6 @@
 # JavaScript Deep Dive
 
-A hands-on journey through advanced JavaScript, the runtime, the event loop, asynchronous programming, browser APIs, and performance.
+A 365-day, hands-on journey through JavaScript internals, browser and Node.js runtimes, TypeScript, frontend engineering, architecture, performance, testing, and system design.
 
 The goal is not to memorize outputs. The goal is to **predict, explain, and prove** what JavaScript does.
 
@@ -17,7 +17,7 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 
 | Day | Topic | Status |
 | --- | --- | --- |
-| 01 | Event Loop, execution order, tasks and microtasks | In progress |
+| 01 | Event Loop, execution order, tasks and microtasks | Published |
 | 02 | Execution context, scope chain and hoisting | Published |
 | 03 | Closures, lexical environments and memory | Published |
 | 04 | this, call, apply, bind and arrow functions | Published |
@@ -29,6 +29,8 @@ The goal is not to memorize outputs. The goal is to **predict, explain, and prov
 | 10 | Node.js event loop and libuv | Planned |
 | 11 | Memory management, garbage collection and leaks | Planned |
 | 12 | Performance, profiling and optimization | Planned |
+
+> **365-day scope:** This table tracks the opening 12 lessons. The remaining curriculum is organized progressively into runtime and language internals, browser platform, TypeScript, frontend frameworks, architecture, quality engineering, performance, security, and a capstone project. Each day will be published with focused exercises and verifiable examples.
 
 ## Requirements
 
