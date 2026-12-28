@@ -1,6 +1,6 @@
 # Day 02 — Execution Context, Scope Chain & Hoisting
 
-**Date:** 2026-12-09
+**Date:** 2026-12-29
 **Level:** Advanced → Expert
 **Runtime:** ECMAScript semantics; verify with Node.js 20+. Each snippet is independent and runs as an ES module (strict mode), unless stated otherwise.
 
@@ -9,6 +9,17 @@
 Understand declaration instantiation versus initialization, TDZ, function and block scope, lexical lookup, closures, per-iteration bindings, module/global differences, and early declaration errors.
 
 **Method:** For every puzzle, commit to the exact output or exception before running it. Identify the binding being read, the environment that owns it, and whether it has been initialized.
+
+## Concept notes
+
+1. [Execution contexts and the call stack](concepts/01-execution-contexts.md)
+2. [Environment Records and lexical scope](concepts/02-environment-records.md)
+3. [Identifier resolution and the scope chain](concepts/03-identifier-resolution.md)
+4. [Declaration instantiation and hoisting](concepts/04-declaration-instantiation.md)
+5. [Temporal Dead Zone and initialization](concepts/05-tdz-initialization.md)
+6. [Function, block and parameter environments](concepts/06-function-block-parameter-scope.md)
+7. [Closures and per-iteration bindings](concepts/07-closures-per-iteration.md)
+8. [Modules, globals and early errors](concepts/08-modules-globals-early-errors.md)
 
 ## 1. Created is not initialized
 
@@ -323,6 +334,13 @@ Questions: Why does outer:before not print global? Which phase does report resol
 - [ ] Used strict mode and avoided accidental globals.
 
 ## Verification
+
+Run the focused tests and the complete suite:
+
+~~~bash
+npm test
+~~~
+
 
 ~~~bash
 node --test tests/day-02.test.js
