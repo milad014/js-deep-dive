@@ -33,3 +33,7 @@ npm test
 - [ ] مسیرهای retention و cleanup را در listener/cache تحلیل می‌کنم.
 - [ ] WeakMap را به‌عنوان راهکار مالکیت حافظه‌ی قطعی معرفی نمی‌کنم.
 - [ ] promise identity و rejection policy را در onceAsync تست می‌کنم.
+
+## Existing challenge lab
+
+The original ten challenge statements are preserved verbatim in [challenges.md](challenges.md). Complete them before reading the solution notes.
