@@ -1,21 +1,38 @@
 # Day 04 — `this` Binding, Function Methods & Arrow Functions
 
-**Date:** 2026-12-11
-**Level:** Advanced → Expert
-**Runtime:** Node.js 20+ ES modules (strict mode), unless a challenge explicitly says otherwise.
+**Level:** Advanced → Expert · **Runtime:** Node.js 20+ ES modules (strict mode)
 
-## Learning goals
+این روز از ۱۰ challenge موجود در همین پوشه استفاده می‌کند و آن‌ها را با درس‌های مفهومی، راه‌حل‌ها و پیاده‌سازی تست‌پذیر تکمیل می‌کند. برای هر snippet ابتدا خروجی را پیش‌بینی کن و بعد اجرا کن.
 
-- Predict `this` from the call site rather than the function's source location.
-- Distinguish default, implicit, explicit, constructor, and lexical binding.
-- Explain how `call`, `apply`, and `bind` differ.
-- Understand method extraction, callback APIs, bound functions, and arrow functions.
-- Implement safe utilities using explicit receiver semantics.
+## Learning path
 
-**Method:** For each snippet, write the exact output or exception before running it. State the call form that determines `this`. Then verify with Node.js. Treat each numbered challenge as an independent exercise unless stated otherwise.
+1. [Call-time `this`](concepts/01-this-is-a-call-time-binding.md)
+2. [Binding modes and strictness](concepts/02-this-modes-and-strictness.md)
+3. [`call`, `apply` and forwarding](concepts/03-call-apply-and-argument-forwarding.md)
+4. [`bind` and partial application](concepts/04-bind-bound-functions-and-partial-application.md)
+5. [Constructor binding and `new.target`](concepts/05-constructor-binding-and-new-target.md)
+6. [Arrow functions and lexical `this`](concepts/06-arrow-functions-and-lexical-this.md)
+7. [Callback contracts and method extraction](concepts/07-callback-contracts-and-method-extraction.md)
+8. [TypeScript `this` typing](concepts/08-typing-this-and-safe-utilities.md)
 
----
+## Practice and implementation
 
+- Complete the 10 challenges below this index, especially challenges 8–10.
+- Read [`solutions/day-04.md`](../../../solutions/day-04.md) only after attempting the exercises.
+- Run `node --test tests/day-04.test.js` and `npm test`.
+- Runtime utility implementation: [`src/day-04.js`](../../../src/day-04.js).
+
+## Senior frontend review
+
+Review callback receiver contracts, stable function identity, class-field arrow trade-offs, event host differences, and TypeScript receiver signatures. Distinguish receiver correctness from stale-closure correctness in UI code.
+
+## Completion checklist
+
+- [ ] Predict default, implicit, explicit, constructor and lexical binding.
+- [ ] Explain detached methods and callback host contracts.
+- [ ] Explain why bound `this` is ignored by `new`.
+- [ ] Implement and test a bind-like utility with documented limitations.
+- [ ] Use TypeScript `this` parameters without confusing them with runtime arguments.
 ## 1. The call site wins
 
 **Problem.** Predict every output. Explain why the same function can observe different receivers.
